@@ -4,3 +4,4 @@ Welcome to my NET-330 wiki!
 * [[Lab 3-3 DHCP Server in Packet Tracer]]
 * [[Lab 4-1]]
 * [[Lab 5-1]]
+* [[Lab 6-1]]
