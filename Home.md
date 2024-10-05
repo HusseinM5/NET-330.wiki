@@ -5,3 +5,4 @@ Welcome to my NET-330 wiki!
 * [[Lab 4-1]]
 * [[Lab 5-1]]
 * [[Lab 6-1]]
+* [[Lab 6-2]]
