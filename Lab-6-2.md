@@ -34,3 +34,15 @@ To verify if our PAT configuration is working we can view the used TCP ports to 
 ```
 # show ip nat translations
 ```
+
+## Simulation Mode 
+
+Simulation Mode can be helpful to track how are packets being moved through the network. It can also be used to figure out where the issue is, we are able to filter for a specific protocol, which is the best part of it:
+
+![image](https://github.com/user-attachments/assets/01069088-89f5-41d4-a999-ea07d4b13c4c)
+
+We can view the packets and how it moves through the network like this:
+
+![image](https://github.com/user-attachments/assets/aa5beb79-3fc5-472a-b800-0382336bace4)
+
+![image](https://github.com/user-attachments/assets/cb0e6694-c339-4f4d-b242-c4c4f372d4bc)
