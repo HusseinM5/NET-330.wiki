@@ -6,3 +6,4 @@ Welcome to my NET-330 wiki!
 * [[Lab 5-1]]
 * [[Lab 6-1]]
 * [[Lab 6-2]]
+* [[Lab 8-1]]
